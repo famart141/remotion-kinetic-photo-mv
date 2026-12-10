@@ -1,0 +1,23 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+build/
+out/
+
+# Personal Media & Rendered Videos (never commit private photos/audio)
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.m4a
+*.jpg
+*.jpeg
+*.png
+!assets/demo-*.png
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.env
+.env.local
